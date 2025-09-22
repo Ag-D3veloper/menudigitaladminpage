@@ -1,0 +1,1 @@
+import{g as o,l as i}from"./chunk-IN3TRHR3.js";import{Ia as a,ua as n}from"./chunk-OCD4EYF3.js";import"./chunk-7CGTOI24.js";var r=class e{constructor(){}static \u0275fac=function(t){return new(t||e)};static \u0275cmp=n({type:e,selectors:[["ag-mainauth"]],decls:1,vars:0,template:function(t,s){t&1&&a(0,"router-outlet")},dependencies:[i,o],encapsulation:2})};export{r as Mainauth};

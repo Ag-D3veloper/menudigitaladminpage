@@ -1,0 +1,1 @@
+import"./chunk-7CGTOI24.js";var t=[{path:"",loadComponent:()=>import("./chunk-USN27TFT.js").then(o=>o.Mainauth),children:[{path:"login",loadComponent:()=>import("./chunk-MSAAOYJG.js").then(o=>o.Loginauth)},{path:"restore",loadComponent:()=>import("./chunk-OP62TIRS.js").then(o=>o.RestoreAuth)},{path:"**",redirectTo:"login"}]}];export{t as Rootauth};
